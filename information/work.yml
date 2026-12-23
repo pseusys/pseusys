@@ -68,7 +68,7 @@ work:
     # --- LIGLAB ---
     - job: Research Intern
       place: Grenoble Computer Science Laboratory (LIG), UGA
-      resp: Compared neural network (DROW) and algorithmic person detectors for 2D LiDAR data on the RobAIR platform. Developed the FTD comparison library, ROS package, and Docker deployment image.
+      resp: Compared neural network (DROW) and algorithmic person detectors for 2D LiDAR data on the RobAIR platform. Built the comparison framework, ROS package, and Docker deployment image. The work continues as TAKHeLiPeD.
       start: Jun '23
       end: Aug '23
       profiles:

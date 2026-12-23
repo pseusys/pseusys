@@ -7,7 +7,7 @@ teaching:
       description: >-
         Led a weekly programming club for high school students as part of ETU's educational outreach program.
         Covered Android Framework application design, Kotlin language fundamentals, and practical coding for a personal project.
-      profiles: [research, cryptography, networking, all]
+      profiles: [research, all]
     - role: Masterclass Instructor
       place: >-
         St. Petersburg Classical Gymnasium #610
@@ -16,4 +16,4 @@ teaching:
       description: >-
         Delivered a semester-long technical masterclass for high school students at the instructor's alma mater.
         Introduced computer science fundamentals and simple competitive task solving in Python.
-      profiles: [research, cryptography, networking, all]
+      profiles: [research, all]

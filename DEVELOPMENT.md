@@ -42,18 +42,16 @@ Each item in the YAML sources has a `profiles:` field. Only items matching the a
 | `backend` | Backend-focused CV |
 | `devops` | DevOps-focused CV |
 | `all` | General-purpose CV |
-| `research` | Research CV (base profile for academic applications) |
-| `cryptography` | Research CV with cryptography focus (inherits `research`) |
-| `networking` | Research CV with networking focus (inherits `research`) |
+| `research` | Research (academic) CV |
 
-Profile inheritance is defined in `curriculum_vitae/scripts/support.py` (`PROFILE_PARENTS`). Child profiles include all items tagged with either their own name or their parent's name — so items tagged `research` automatically appear in `cryptography` and `networking` builds.
+Profiles are defined in `curriculum_vitae/scripts/support.py` (`CVProfile`).
 
 Special profile values in YAML:
 
 - `all` — item appears in every profile
 - `none` — item is hidden from all profiles (used to keep items in source without publishing them)
 
-Research profiles (`research`, `cryptography`, `networking`) use `base_research.tex` (single-column: header → contact + research interests → full-width sections: education, work, publications, projects, events, teaching, skills + certifications). All other profiles use `base.tex` (two-column paracol layout).
+The `research` profile uses `base_research.tex` (single-column: header → contact + research interests → full-width sections: education, work, publications, projects, events, teaching, skills + certifications). All other profiles use `base.tex` (two-column paracol layout).
 
 ### Build features
 
@@ -95,7 +93,7 @@ make build-all-cv
 make clean
 ```
 
-Profiles: `frontend`, `backend`, `devops`, `all`, `research`, `cryptography`, `networking`.
+Profiles: `frontend`, `backend`, `devops`, `all`, `research`.
 
 Output PDFs are written to `curriculum_vitae/pdf/<profile>.pdf`.
 

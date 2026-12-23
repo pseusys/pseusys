@@ -11,8 +11,8 @@ projects:
       Noisy, Sparse, Smooth) use EWMA-based rate tracking and exponential/Gaussian timing to prevent
       traffic-analysis fingerprinting. Post-quantum KEM (Classic McEliece 348864) combined with X25519
       ECDH and BLAKE3 key derivation; software (XChaCha20-Poly1305) and hardware (AES-GCM-256) cipher
-      suites. Rust reference implementation covers full crypto stack and all decoy modes; session layer
-      in progress. Paper in preparation.
+      suites. Specified, implemented in Rust and evaluated against fifteen other encrypted and
+      obfuscated transports and machine-learning traffic classifiers. Paper in preparation.
     link: https://github.com/pseusys/TYPHOON
     start: 2024
     end: Present
@@ -84,21 +84,18 @@ projects:
       - backend
       - devops
 
-  - name: Follow the DROW
+  - name: TAKHeLiPeD (lidar-vision)
     tools: Python, C++, PyTorch, ROS, Docker, pybind11
     desc: >-
-      LIG research internship: comparison framework for neural network (DROW) and
-      algorithmic person detectors on 2D LiDAR data. Key finding: DROW dataset annotation
-      quality is severely limited (valid annotations cover ~20 s out of 3 min of recorded
-      data), explaining large performance gaps vs. the algorithmic baseline. Contributions:
-      Annotator ROS node for manual dataset re-annotation via RViz; PersonTracker node with
-      four selectable follow-me policies (First, Closest, Tracked, None). Post-internship:
-      extended with FROG and JRDB dataset support, four new architectures (FullScanCNN,
-      SpaceTimeCNN, FullScanTransformer, Li2Former), and a unified training/evaluation
-      pipeline.
-    link: https://github.com/pseusys/current/tree/master/pr3
+      Person detection from knee-height 2D LiDAR on mobile robots, started during the 2023
+      LIG research internship on the RobAIR robot. TAKHeLiPeD is a streaming detector with a
+      learned object memory: 87.6% AP at 0.5 m on the FROG benchmark against 75.6% for the
+      strongest published detector (DR-SPAAM), at about 11 ms per frame on a CPU. Reproduces DROW3,
+      DR-SPAAM, Li2Former and LFE as baselines; the detection, tracking and follow-me
+      pipeline runs on RobAIR over ROS. Paper in preparation.
+    link: https://github.com/pseusys/lidar-vision
     start: 2023
-    end: 2024
+    end: Present
     profiles:
       - frontend
       - backend

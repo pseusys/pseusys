@@ -61,7 +61,7 @@ def _md_process_lines(string: str) -> str:
 
 
 def _escape_latex_specials(text: str) -> str:
-    """Escape &, #, _ for LaTeX, but leave URLs and \\href{}{} untouched."""
+    """Escape &, #, _, % for LaTeX, but leave URLs and \\href{}{} untouched."""
     parts = _LATEX_HREF_SPLIT.split(text)
     result = []
     for i, part in enumerate(parts):
@@ -75,7 +75,7 @@ def _escape_latex_specials(text: str) -> str:
                 if j % 2 == 1:
                     result.append(url_part)  # Raw URL — leave untouched
                 else:
-                    result.append(url_part.replace("&", r"\&").replace("#", r"\#").replace("_", r"\_"))
+                    result.append(url_part.replace("&", r"\&").replace("#", r"\#").replace("_", r"\_").replace("%", r"\%"))
     return "".join(result)
 
 
