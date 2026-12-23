@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build Website and Deploy It to GitHub Pages
+    name: Build Website
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository 🛎️
@@ -38,15 +38,16 @@ jobs:
       - name: Build static site 🏗️
         working-directory: website
         run: npm run build
-        
-      - name: No Jekyll ❌
-        run: |
-          touch website/out/.nojekyll
 
       - name: Upload Pages artifact 📦
         uses: actions/upload-pages-artifact@v3
         with:
           path: website/out
 
+  deploy:
+    name: Deploy Website to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy 🌐
         uses: actions/deploy-pages@v4
