@@ -24,6 +24,19 @@ export default function Home() {
         network security.
       </p>
       <p className="mt-3 text-gray-700 leading-relaxed">
+        I write most of my code together with AI coding agents, and I set up my repositories for
+        that with a layout of my own:{' '}
+        <a
+          href="https://github.com/pseusys/agentic-layout-template"
+          className="text-blue-600 hover:underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          agentic-layout-template
+        </a>
+        , an opinionated template for repositories adopting agentic development.
+      </p>
+      <p className="mt-3 text-gray-700 leading-relaxed">
         I am actively looking for PhD positions in computer science, with a focus on network security, privacy, and related areas.
       </p>
       <p className="mt-3 text-gray-700 leading-relaxed">
