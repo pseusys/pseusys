@@ -1,0 +1,91 @@
+publications:
+  items:
+    - title: "TYPHOON: Transfer Your Packets Hidden Over Observed Networks"
+      type: paper
+      status: in preparation
+      year: 2026
+      authors:
+        - Aleksandr Sergeev
+      venue: "Targeting PoPETs 2027"
+      abstract: >-
+        Specifies, implements and evaluates TYPHOON, an encrypted UDP transport in which every
+        connection randomises its own fake header, padding and cover traffic, with a
+        single-packet post-quantum handshake (Classic McEliece with X25519). Against fifteen
+        other encrypted and obfuscated transports and machine-learning classifiers at three
+        levels of adversary knowledge, per-connection randomisation held up better than fixed
+        protocol mimicry. Includes a Rust reference implementation.
+      link: https://github.com/pseusys/TYPHOON
+      profiles:
+        - all
+    - title: "TAKHeLiPeD: a LiDAR person detector that remembers"
+      type: paper
+      status: in preparation
+      year: 2026
+      authors:
+        - Aleksandr Sergeev
+      abstract: >-
+        A streaming person detector for knee-height 2D LiDAR on mobile robots: a 1D ConvNeXt
+        U-Net plus a learned object memory that tells people from furniture over 1 to 60 s.
+        On the FROG benchmark it reaches 87.6% AP at 0.5 m (three-seed mean), against 75.6%
+        for the strongest published detector (DR-SPAAM), at about 11 ms per frame on a CPU.
+      link: https://github.com/pseusys/lidar-vision
+      profiles:
+        - all
+
+  reports:
+    - title: Comparison of Neural Network and Algorithmic Based Person Detectors for LiDAR Data
+      type: technical report
+      status: completed
+      year: 2023
+      authors:
+        - Aleksandr Sergeev
+      supervisor: Olivier Aycard
+      institution: Grenoble Computer Science Laboratory (LIG), UGA
+      abstract: >-
+        Compared two person detection methods for 2D LiDAR data: a heuristic cluster-based
+        algorithmic detector and a deep learning DROW detector based on 1D convolutional
+        architecture. Developed the Follow-the-DROW (FTD) library, ROS package, and Docker
+        image for detector comparison and deployment on the RobAIR platform. Identified
+        significant annotation quality issues in the DROW dataset affecting evaluation
+        reliability; full quantitative comparison was not completed due to computing resource
+        constraints.
+      link: https://github.com/pseusys/current/tree/master/pr3
+      # Superseded by the TAKHeLiPeD paper (2026-10-06); hidden from CVs, kept for the record.
+      profiles:
+        - none
+
+  theses:
+    - title: Simulation Framework Code Generation
+      degree: Master of Science
+      university: Université Grenoble Alpes / Grenoble INP - Ensimag
+      year: 2025
+      supervisor: Camille Bellot
+      company: Ansys (acquired by Synopsys)
+      abstract: >-
+        Designed and implemented a schema-driven code generation system for Ansys's simulation
+        framework (DPF), replacing manually maintained client libraries in Python, C++, and C#
+        with auto-generated code from a single schema definition. Evaluated multiple schema
+        technologies (FlatBuffers, Protobuf, Cap'n Proto, etc.), designed a front-end/back-end
+        generation pipeline with intermediate representation, and integrated the generator
+        into existing CMake and Poetry build systems.
+      profiles:
+        - all
+    - title: "Potentially Dangerous to Humans Plant Species Spread Monitoring Software System Developing"
+      degree: Bachelor of Technology
+      university: St. Petersburg Electrotechnical University (ETU)
+      department: Department of Computer Engineering (MOEVM), Faculty KTI
+      year: 2022
+      supervisor: Mikhail M. Zaslavsky
+      abstract: >-
+        Developed a monitoring system for Sosnowsky's hogweed (Heracleum sosnowskyi),
+        an invasive phototoxic plant species. The system combines a Django/PostGIS server
+        backend, a Flutter/BLoC mobile client for field reporting, and a TensorFlow-based
+        ML image classification module for species identification. The classifier uses
+        MobileNetV2 transfer learning (pretrained on ImageNet) to distinguish three classes
+        (hogweed, cetera, other) over a dataset of 7100 images per class sourced from
+        OpenImages and iNaturalist, achieving 92% accuracy with 0.4s inference time and
+        a 79.3 MB TensorFlow Lite model. The backend uses PostGIS/PostgreSQL for
+        geospatial tracking of reported sightings.
+      link: https://github.com/pseusys/HogWeedGo
+      profiles:
+        - all
