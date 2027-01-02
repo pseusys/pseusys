@@ -1,0 +1,19 @@
+research:
+  statements:
+    - profiles: [research]
+      text: >-
+        My research interests span network protocol design, distributed systems, and applied
+        cryptography, with a focus on how security and correctness properties can be designed
+        into networked systems from first principles. I approach this from both directions:
+        building protocols that make strong security guarantees in practice (TYPHOON, a
+        privacy-preserving UDP transport; Airwire, a hybrid web/SMS messenger) and reasoning
+        formally about correctness under adversarial and uncertain network conditions. I also
+        build perception for mobile robots (TAKHeLiPeD, a LiDAR person detector with learned
+        object memory). For doctoral research, I am interested in exploring this boundary more broadly — across
+        wireless and IoT protocols, distributed consensus and fault tolerance, robotics and
+        autonomous systems, and security analysis at the network and transport layers. I aim
+        to work at the intersection of rigorous theoretical foundations and real-world
+        protocol engineering.
+  keywords:
+    - profiles: [research]
+      text: "Network protocol design; Distributed systems; Peer-to-peer networks; Applied cryptography; Transport protocols; Wireless and IoT security; Distributed algorithms; Robotics and autonomous systems; Peer-to-peer networks; Traffic analysis; Formal protocol specification"
